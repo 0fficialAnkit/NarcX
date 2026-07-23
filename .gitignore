@@ -1,0 +1,86 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+venv.bak/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Testing and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.log
+
+# Jupyter / notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# AI / ML / LLM project artifacts
+models/
+checkpoints/
+weights/
+artifacts/
+runs/
+outputs/
+logs/
+wandb/
+mlruns/
+tensorboard/
+lightning_logs/
+cache/
+tmp/
+
+# Common ML model formats
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.h5
+*.bin
+*.safetensors
+*.joblib
+*.pkl
+*.pickle
+
+# Dataset folders (common for local experiments)
+data/
+datasets/
+raw_data/
+processed_data/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Claude / AI tooling folders
+.claude/
+claude/
+
+# Miscellaneous local helper file
+antigravity
