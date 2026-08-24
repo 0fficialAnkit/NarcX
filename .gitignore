@@ -84,3 +84,6 @@ claude/
 
 # Miscellaneous local helper file
 antigravity
+
+# Configuration file with credentials
+config.py

@@ -34,8 +34,7 @@ from telegram.ext import (
 # ─────────────────────────────────────────────────────────────────────────────
 # Configuration
 # ─────────────────────────────────────────────────────────────────────────────
-TOKEN                = "7279484881:AAHQN-E1AAhZZyVVfPhG4U40-rWrvc6Aewk"
-POLICE_GROUP_CHAT_ID = "1187069468"   # ankit
+from config import TOKEN, POLICE_GROUP_CHAT_ID
 SLANGS_CSV           = "slangs.csv"   # single source of truth for all drug slangs
 
 user_phone_numbers = {}

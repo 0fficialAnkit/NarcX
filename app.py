@@ -11,8 +11,7 @@ import sys
 app = Flask(__name__)
 
 # Telegram Bot Credentials
-TOKEN = "7279484881:AAHQN-E1AAhZZyVVfPhG4U40-rWrvc6Aewk"
-POLICE_GROUP_CHAT_ID = "1187069468" #ankit
+from config import TOKEN, POLICE_GROUP_CHAT_ID
 
 # Load the trained machine learning model
 try:
